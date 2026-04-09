@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  overflow-x: hidden;
+}
+
+h1,h2,h3,h4 {
+  font-family: "Space Grotesk", sans-serif;
+}
+
+/* Prevent layout breaking */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Market ticker animation */
+@keyframes ticker {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+* {
+  transition: all 0.2s ease;
+}
+
+@keyframes scrollTicker {
+  0% { transform: translateX(100%); }
+  100% { transform: translateX(-100%); }
+}
+
+.animate-scroll {
+  animation: scrollTicker 25s linear infinite;
+}
