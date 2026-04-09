@@ -400,9 +400,9 @@ AI Signal Confidence: 87%
     <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-10 mt-16">
 
       {[
-        { name: "Alex Morgan", roi: "+210%" },
-        { name: "Sophia Chen", roi: "+185%" },
-        { name: "Daniel Cruz", roi: "+162%" },
+        { name: "Emmanuel O", roi: "+210%" },
+        { name: "Rotimi Micheal", roi: "+185%" },
+        { name: "GIG", roi: "+162%" },
       ].map((trader, i) => (
 
         <div
